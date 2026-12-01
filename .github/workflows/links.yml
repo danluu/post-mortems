@@ -2,7 +2,7 @@ name: Check Markdown links
 on:
   push:
     branches:
-      - main
+      - master
   pull_request:
     types: [assigned, opened, synchronize, reopened]
 jobs:
