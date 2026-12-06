@@ -538,6 +538,8 @@
 
 [Postmortem Templates](https://github.com/dastergon/postmortem-templates) is a collection of postmortem templates from various sources.
 
+[Learn From Mistakes](https://www.learnfrommistakes.in/) rewrites 200+ public postmortems (2005–2026) as explainers, each linked to its original postmortem or regulator report and grouped by failure pattern (config pushes, cascading failures, DNS, BGP, auth).
+
 ## Analysis
 
 [How Complex Systems Fail](https://stuff.mit.edu/afs/athena/course/2/2.75/resources/random/How%20Complex%20Systems%20Fail.pdf)
