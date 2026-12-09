@@ -538,6 +538,8 @@
 
 [Postmortem Templates](https://github.com/dastergon/postmortem-templates) is a collection of postmortem templates from various sources.
 
+[12happy's list of major outages in 2026](https://www.12hpy.com/blog/biggest-outages-2026) gives dates, durations and each company's own explanation, with links to its post-incident report where one was published.
+
 ## Analysis
 
 [How Complex Systems Fail](https://stuff.mit.edu/afs/athena/course/2/2.75/resources/random/How%20Complex%20Systems%20Fail.pdf)
