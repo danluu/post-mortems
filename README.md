@@ -538,6 +538,8 @@
 
 [Postmortem Templates](https://github.com/dastergon/postmortem-templates) is a collection of postmortem templates from various sources.
 
+[agent-postmortems](https://github.com/swarmproof/agent-postmortems). Structured public database of 181 sourced AI-agent failures (102 realized production incidents and 79 demonstrated hazards) with ordered causal chains, primary sources, and JSON exports.
+
 ## Analysis
 
 [How Complex Systems Fail](https://stuff.mit.edu/afs/athena/course/2/2.75/resources/random/How%20Complex%20Systems%20Fail.pdf)
