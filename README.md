@@ -538,6 +538,8 @@
 
 [Postmortem Templates](https://github.com/dastergon/postmortem-templates) is a collection of postmortem templates from various sources.
 
+[Systems Failed](https://www.systemsfailed.dev) groups public postmortems by how they failed, such as cascades and thundering herds, with facts checked against quotes from the original postmortem.
+
 ## Analysis
 
 [How Complex Systems Fail](https://stuff.mit.edu/afs/athena/course/2/2.75/resources/random/How%20Complex%20Systems%20Fail.pdf)
